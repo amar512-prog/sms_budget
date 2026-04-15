@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Intentionally empty for now. -->
+    </cloud-backup>
+    <device-transfer>
+        <!-- Intentionally empty for now. -->
+    </device-transfer>
+</data-extraction-rules>
